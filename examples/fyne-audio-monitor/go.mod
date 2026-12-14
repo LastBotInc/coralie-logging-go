@@ -1,6 +1,6 @@
 module github.com/LastBotInc/coralie-logging-go/examples/fyne-audio-monitor
 
-go 1.27.4
+go 1.27.5
 
 replace github.com/LastBotInc/coralie-logging-go => ../..
 
