@@ -4,7 +4,7 @@
 
 | Property | Value |
 |----------|-------|
-| Language | Go 1.27.4+ |
+| Language | Go 1.27.5+ |
 | Module | `github.com/LastBotInc/coralie-logging-go` |
 | Type | Shared library (logging package) |
 | Packages | `pkg/clog`, `pkg/pcmlog` |
