@@ -10,6 +10,11 @@ All notable changes to coralie-logging-go will be documented in this file.
 
 ## [Unreleased]
 
+## 2026-12-14
+
+- Go 1.27.5 toolchain for the module, the example and docs (fixes the Go
+  advisories in `encoding/json`, `mime/multipart`, `net/http`; LAS-6162).
+
 ## 2026-11-11
 
 - Go 1.27.4 toolchain for the module, CI and docs (go1.26.10 was affected by
